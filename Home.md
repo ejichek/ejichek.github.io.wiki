@@ -27,15 +27,15 @@ Welcome to the ejichek.github.io wiki!
 цитаты с исходными кодами
 скриншоты
 Для написания кода личной страницы и веб-приложения рекомендуется использовать:
-https://html5book.ru/
-http://htmlbook.ru/
-http://javascript.ru/
-https://learn.javascript.ru/
-https://www.codecademy.com/
-http://www.w3schools.com/html/html_intro.asp - справочник, примеры, тесты
-https://notepad-plus-plus.org/
-http://www.sublimetext.com/
+* https://html5book.ru/
+* http://htmlbook.ru/
+* http://javascript.ru/
+* https://learn.javascript.ru/
+* https://www.codecademy.com/
+* http://www.w3schools.com/html/html_intro.asp - справочник, примеры, тесты
+* https://notepad-plus-plus.org/
+* http://www.sublimetext.com/
 
 Домашняя страница песочницы лабораторных работ по курсу ИТ:
-https://stankin.github.io/inet-2017/ - доступ к спискам групп и личным страницам
-https://github.com/stankin/inet-2017 - репозиторий
+* https://stankin.github.io/inet-2017/ - доступ к спискам групп и личным страницам
+* https://github.com/stankin/inet-2017 - репозиторий
