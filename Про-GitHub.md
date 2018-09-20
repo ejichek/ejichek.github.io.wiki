@@ -29,24 +29,24 @@ GitHub — крупнейший веб-сервис для хостинга IT-�
 
 GitHub наиболее популярен среди Ruby-разработчиков. Кроме того, многие крупные IT-компании размещают свои официальные репозитории на этом сервисе:
 
-1.Facebook
-2.Twitter
-3.Google
-4.HP webOS
-5.Yahoo
-6.Perl
-7.RedHat
-8.Erlang
-9.Scala
-10.Ruby on Rails
-11.CyanogenMod
-12.PHP
-13.JUnit
-14.jQuery
-15.Prototype
-16.MooTools
-17.Microsoft
-18.osCommerce
-19.Valve
-20.Apple
+1. Facebook
+1. Twitter
+1. Google
+1. HP webOS
+1. Yahoo
+1. Perl
+1. RedHat
+1. Erlang
+1. Scala
+1. Ruby on Rails
+1. CyanogenMod
+1. PHP
+1. JUnit
+1. jQuery
+1. Prototype
+1. MooTools
+1. Microsoft
+1. osCommerce
+1. Valve
+1. Apple
 На GitHub размещают свои открытые проекты федеральные агентства США.
